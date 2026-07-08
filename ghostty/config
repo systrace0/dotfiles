@@ -1,0 +1,39 @@
+command = ~/ghostty-tmux.sh
+
+# FONT CONFIGURATIONS
+font-family = Iosevka Nerd Font
+font-thicken = true
+font-thicken-strength = 64
+
+# THEME
+theme = Black Metal (Venom)
+
+# BACKGROUND
+background-opacity = 0.70
+background-blur-radius = 16
+background = #000000
+
+# WINDOW
+window-padding-x = 10
+window-padding-y = 10
+window-save-state = always
+
+# MOUSE
+mouse-hide-while-typing = true
+
+# ESSENTIAL
+scrollback-limit = 25000000
+
+# TMUX CONFIGURATIONS
+keybind = cmd+s=text:\x01s              # tmux save-buffer (Ctrl-a s)
+keybind = cmd+b=text:\x01z              # tmux zoom pane (Ctrl-a z)
+keybind = cmd+h=text:\x01h              # tmux left pane (Ctrl-a h)
+keybind = cmd+j=text:\x01j              # tmux down pane (Ctrl-a j)
+keybind = cmd+k=text:\x01k              # tmux up pane (Ctrl-a k)
+keybind = cmd+l=text:\x01l              # tmux right pane (Ctrl-a l)
+
+# PREFIXES
+keybind = cmd+1=text:\x010              # tmux pane 0
+keybind = cmd+2=text:\x011              # tmux pane 1
+keybind = cmd+3=text:\x012              # tmux pane 2
+keybind = cmd+=text:\x01:               # tmux command mode
