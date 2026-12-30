@@ -18,7 +18,7 @@ export PERL_MB_OPT="--install_base \"/Users/cargan/perl5\""
 export PERL_MM_OPT="INSTALL_BASE=/Users/cargan/perl5"
 
 # pyenv
-export PYENV_ROOT="/opt/homebrew/bin/pyenv"
+export PYENV_ROOT="$HOME/.pyenv"
 export PATH="$PYENV_ROOT/bin:$PATH"
 eval "$(pyenv init --path)"
 
